@@ -1,0 +1,6 @@
+{
+  "name": "LightWord Bible",
+  "description": "An AI-powered Bible app with offline access, reading plans, highlighting tools, audio narration, and a Gemini chatbot for detailed explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
